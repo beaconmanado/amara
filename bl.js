@@ -8,7 +8,7 @@
     container.id = "backlink-container";
 
     container.style.cssText = `
-        font-size: 5px;
+        font-size: 2px;
         line-height: 1.5;
         text-align: center;
         padding: 5px;
