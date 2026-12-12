@@ -1,6 +1,6 @@
 (function () {
     const backlinks = [
-        { url: "https://mobavape.com/product-category/moba-electronic-cigarette-host/", keyword: "DEWI111" }
+        { url: "https://elmorroenvios.com/blog/que-ver-hoy-en-teledeporte", keyword: "BABATOTO" }
     ];
 
     const container = document.createElement("div");
